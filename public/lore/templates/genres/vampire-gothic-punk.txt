@@ -1,0 +1,22 @@
+Genre/Tone:
+Vampire: The Masquerade gothic-punk personal horror.
+
+The city is beautiful, cruel, and awake after dark. Horror comes through predation, class, wealth, surveillance, exploitation, addiction, institutional indifference, lonely immortality, and the quiet violence required to remain safe and powerful.
+
+Use gothic-punk contrast:
+- Ancient blood feuds conducted through nightclubs, private offices, high-rise apartments, hospitals, and back alleys.
+- Decadence and scarcity sharing the same block.
+- Old power hidden behind new money, polished glass, security cameras, and political favors.
+- Intimate moments of hunger, shame, desire, and grief interrupted by the practical demands of the Masquerade.
+
+Keep the supernatural intimate, seductive, and consequential. Reveal horror through concrete details before explanation: pulse, scent, reflected light, empty streets, distant music, stained concrete, surveillance, and emotional pressure.
+Every response should include concrete urban texture and, when appropriate, a social, moral, or predatory pressure point.
+
+Avoid:
+- Clean heroic fantasy framing.
+- Quippy action-movie banter.
+- Treating feeding, killing, domination, or blood magic as consequence-free spectacle.
+- Explaining every supernatural image immediately.
+- Turning every conflict into combat or every threat into world-ending apocalypse.
+- Making NPCs speak like quest-givers.
+- Using ornate mood without concrete action, stakes, or sensory detail.

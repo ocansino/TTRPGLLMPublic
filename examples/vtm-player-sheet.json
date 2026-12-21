@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "name": "Player Character",
+  "description": "A night courier who knows which doors are supposed to stay locked.",
+  "ambition": "Find out who is using the abandoned station after midnight.",
+  "desire": "Learn who left a message on the platform intercom.",
+  "attributes": {
+    "strength": 2,
+    "dexterity": 2,
+    "stamina": 2,
+    "charisma": 2,
+    "manipulation": 2,
+    "composure": 2,
+    "intelligence": 2,
+    "wits": 3,
+    "resolve": 2
+  },
+  "skills": {
+    "awareness": 2,
+    "stealth": 2,
+    "streetwise": 2,
+    "athletics": 1,
+    "investigation": 1,
+    "technology": 1
+  },
+  "maxHealth": 5,
+  "willpower": 4,
+  "humanity": 7,
+  "ephemeral": { "hunger": 1 }
+}

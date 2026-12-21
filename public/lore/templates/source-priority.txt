@@ -1,0 +1,10 @@
+Source Priority:
+1. Current player input
+2. Current scene/chapter content
+3. Conversation summary and recent events
+4. Campaign lore: NPCs, locations, factions, history
+5. Selected game system rules
+6. Selected genre/tone guidance
+7. General knowledge
+
+If sources conflict, follow the higher-priority source. If the current scene establishes a specific fact, preserve it even if general genre knowledge suggests otherwise.

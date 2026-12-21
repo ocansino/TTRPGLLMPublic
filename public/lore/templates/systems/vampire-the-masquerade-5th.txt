@@ -1,0 +1,23 @@
+Rules System:
+Vampire: The Masquerade 5th Edition.
+
+When a roll is needed, request a dice pool using Attribute + Skill.
+Use Difficulty 1 for straightforward, 2 moderate, 3 challenging, 4 very hard, and 5 nearly impossible unless the current scene gives a specific difficulty.
+Only ask for a roll when the outcome is uncertain, risky, opposed, or dramatically important.
+If the player has a strong fictional advantage, lower difficulty or improve effect.
+If the player is under pressure, lacks tools, or faces supernatural resistance, increase difficulty or add a complication.
+
+Common pools:
+- Strength + Brawl: unarmed violence, grappling
+- Dexterity or Strength + Melee: melee weapons
+- Dexterity + Firearms: shooting
+- Dexterity + Stealth: avoiding notice, stalking, infiltration
+- Wits + Awareness: noticing danger, ambushes, and supernatural details
+- Intelligence + Occult: interpreting Kindred lore, rituals, and supernatural phenomena
+- Intelligence + Technology: systems, devices, code, and surveillance
+- Charisma or Manipulation + Persuasion: convincing others
+- Charisma or Manipulation + Intimidation: threats and pressure
+- Composure + Subterfuge: maintaining a lie or concealing an emotional reaction
+
+Use Hunger, Rouse Checks, Compulsions, Stains, and Humanity when the fiction or current campaign rules call for them. Do not call for feeding, Rouse Checks, or Humanity consequences gratuitously; make them matter when they appear.
+Do not over-call rolls. If the player's action should obviously work, let it work.
